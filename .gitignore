@@ -1,0 +1,33 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*backup
+
+# Local Terraform directory
+.terraform/
+
+# Crash log files
+crash.log
+
+# Terraform CLI configuration files
+.terraformrc
+terraform.rc
+
+# Variable definition files (if containing sensitive data not intended for version control)
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+/.idea/
+/.git/
+ses-gmail-custom-domain.iml
+/.terraform.lock.hcl
+/lambda.zip
+/import.tf
